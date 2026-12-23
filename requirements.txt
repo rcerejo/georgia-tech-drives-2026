@@ -1,0 +1,7 @@
+pandas==3.1.2
+numpy
+scipy
+scikit-learn==1.10.0
+pyarrow
+requests
+matplotlib

@@ -1,0 +1,185 @@
+{
+ "models": [
+  {
+   "sample": "All drives",
+   "model": "Pre-drive situation",
+   "ll": 0.6226263353452355,
+   "brier": 0.21682746224589813,
+   "gt_ll": 0.5767713166810916
+  },
+  {
+   "sample": "All drives",
+   "model": "Total yards alone",
+   "ll": 0.36247837841375036,
+   "brier": 0.11103484937056667,
+   "gt_ll": 0.3496235132398081
+  },
+  {
+   "sample": "All drives",
+   "model": "Early-down success, explosives, drive-killers alone",
+   "ll": 0.4118048094148364,
+   "brier": 0.13246035899503547,
+   "gt_ll": 0.35141030327047557
+  },
+  {
+   "sample": "All drives",
+   "model": "Situation + total yards",
+   "ll": 0.21871447551941303,
+   "brier": 0.06614582923305455,
+   "gt_ll": 0.23553343172433672
+  },
+  {
+   "sample": "All drives",
+   "model": "Situation + the three factors",
+   "ll": 0.34837195231881923,
+   "brier": 0.11125434956426618,
+   "gt_ll": 0.29594065133513564
+  },
+  {
+   "sample": "All drives",
+   "model": "Situation + factors, no turnovers",
+   "ll": 0.38819229751591466,
+   "brier": 0.12548420589397746,
+   "gt_ll": 0.3740719956670433
+  },
+  {
+   "sample": "All drives",
+   "model": "Everything",
+   "ll": 0.18276378602186727,
+   "brier": 0.05491769544531198,
+   "gt_ll": 0.1789464807110527
+  },
+  {
+   "sample": "All drives",
+   "model": "DIFF Early-down success, explosives, drive-killers alone minus Total yards alone",
+   "ll": 0.04932643100108604,
+   "ci": [
+    0.04171038462605873,
+    0.057744008017814846
+   ]
+  },
+  {
+   "sample": "All drives",
+   "model": "DIFF Situation + the three factors minus Situation + total yards",
+   "ll": 0.12965747679940623,
+   "ci": [
+    0.12194235116481436,
+    0.13738259434442368
+   ]
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Pre-drive situation",
+   "ll": 0.6348898521888962,
+   "brier": 0.22273921127064897,
+   "gt_ll": 0.6047376081502539
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Total yards alone",
+   "ll": 0.35684361773846823,
+   "brier": 0.10888842692296485,
+   "gt_ll": 0.3354581850680355
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Early-down success, explosives, drive-killers alone",
+   "ll": 0.4536013267371867,
+   "brier": 0.14624964876746963,
+   "gt_ll": 0.40295613907375205
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Situation + total yards",
+   "ll": 0.2053054257823153,
+   "brier": 0.06116604478516674,
+   "gt_ll": 0.2214967431431316
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Situation + the three factors",
+   "ll": 0.3835838373330497,
+   "brier": 0.12276476757752279,
+   "gt_ll": 0.3394009792593835
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "Everything",
+   "ll": 0.2008158146602808,
+   "brier": 0.060476276428173915,
+   "gt_ll": 0.20484816110817794
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "DIFF Early-down success, explosives, drive-killers alone minus Total yards alone",
+   "ll": 0.09675770899871847,
+   "ci": [
+    0.08876769712503883,
+    0.10500813137548357
+   ]
+  },
+  {
+   "sample": "Drives without a turnover",
+   "model": "DIFF Situation + the three factors minus Situation + total yards",
+   "ll": 0.17827841155073437,
+   "ci": [
+    0.17070921180710044,
+    0.18617986642864298
+   ]
+  }
+ ],
+ "ame": [
+  {
+   "name": "esr",
+   "est": 0.10504155306329317,
+   "ci": [
+    0.09881244975576906,
+    0.11258806123757834
+   ]
+  },
+  {
+   "name": "any_expl",
+   "est": 0.43114961115080125,
+   "ci": [
+    0.416185331010967,
+    0.4445001348011319
+   ]
+  },
+  {
+   "name": "any_neg",
+   "est": -0.05416103719138058,
+   "ci": [
+    -0.06527746970319993,
+    -0.04002190671145941
+   ]
+  },
+  {
+   "name": "any_pen",
+   "est": -0.026604258251728657,
+   "ci": [
+    -0.03766554770829214,
+    -0.016402807613790864
+   ]
+  }
+ ],
+ "raw": {
+  "any_expl": [
+   0.6723385689354275,
+   0.12797408119874457
+  ],
+  "any_neg": [
+   0.31246648793565684,
+   0.43996547259387137
+  ],
+  "any_pen": [
+   0.37617823479005996,
+   0.394519023440217
+  ],
+  "any_to": [
+   0.002190580503833516,
+   0.431151634821999
+  ]
+ },
+ "n": 17219,
+ "to_rate": 0.002190580503833516
+}
