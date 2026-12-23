@@ -75,7 +75,7 @@ details summary{{cursor:pointer;color:var(--accent);padding:12px 0}}.long{{max-h
 <p>Season totals hide the specific place an offense falls behind. Georgia Tech’s early downs looked ordinary; its third downs did not. The next step is to test whether the third-down gap persists in 2027, since one season cannot separate a real weakness from a bad year.</p>
 <h2>Research materials</h2>
 <details><summary>all 136 drives</summary><div class="long"><table class="data-table" id="all"></table></div></details>
-<div class="case-links"><a href="assets/georgia-tech-drives-2026.csv">drive data (CSV) ↗</a><a href="https://github.com/sportsdataverse/sportsdataverse-data" target="_blank" rel="noreferrer">SportsDataverse ↗</a><a href="https://ramblinwreck.com/boxscore/167" target="_blank" rel="noreferrer">official box score example ↗</a></div>
+<div class="case-links"><a href="https://github.com/rcerejo/georgia-tech-drives-2026" target="_blank" rel="noreferrer">repository ↗</a><a href="assets/georgia-tech-drives-2026.csv">drive data (CSV) ↗</a><a href="https://github.com/sportsdataverse/sportsdataverse-data" target="_blank" rel="noreferrer">SportsDataverse ↗</a><a href="https://ramblinwreck.com/boxscore/167" target="_blank" rel="noreferrer">official box score example ↗</a></div>
 </main><footer class="shell footer"><span>© 2026 Roshan Cerejo</span><span>analysis portfolio</span></footer><div id="tip" role="status"></div>
 <script src="script.js"></script>
 <script>{js}</script>
